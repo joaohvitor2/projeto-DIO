@@ -1,6 +1,6 @@
-# Relatório de Testes - Metasploitable 2
-
-Alvo: 192.168.56.101 (ambiente de laboratório Metasploitable 2)
+# Relatório de Testes - Metasploitable 2 
+* aviso: foi ultilizado IA na formatação, pois n tenho experiencia com github
+* Alvo: 192.168.56.101 (ambiente de laboratório Metasploitable 2)
 
 ## 1. Wordlists usadas
 Para os testes de login, usei duas listas simples de texto:
